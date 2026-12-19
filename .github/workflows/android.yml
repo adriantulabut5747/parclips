@@ -43,9 +43,10 @@ jobs:
           PARCLIPS_KEYSTORE_PASSWORD: ${{ secrets.PARCLIPS_KEYSTORE_PASSWORD }}
           PARCLIPS_KEY_ALIAS: ${{ secrets.PARCLIPS_KEY_ALIAS }}
           PARCLIPS_KEY_PASSWORD: ${{ secrets.PARCLIPS_KEY_PASSWORD }}
-          # Add these in the repo's Settings > Secrets and variables > Actions. Empty means phone-only mode.
-          PARCLIPS_SUPABASE_URL: ${{ secrets.PARCLIPS_SUPABASE_URL }}
-          PARCLIPS_SUPABASE_ANON_KEY: ${{ secrets.PARCLIPS_SUPABASE_ANON_KEY }}
+          # Repo secrets with these names override the defaults below.
+          # The project URL and anon key are public by design (row level security protects the data).
+          PARCLIPS_SUPABASE_URL: ${{ secrets.PARCLIPS_SUPABASE_URL || 'https://hylfteiecsafkoqoyrjr.supabase.co' }}
+          PARCLIPS_SUPABASE_ANON_KEY: ${{ secrets.PARCLIPS_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh5bGZ0ZWllY3NhZmtvcW95cmpyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2NzIwMjEsImV4cCI6MjExMzI0ODAyMX0.nmYCRBZSDcsTopNn_5tc7GTVrvlOQ_GUiYFUujIpIP8' }}
           PARCLIPS_WEB_APP_URL: ${{ vars.PARCLIPS_WEB_APP_URL }}
         run: ./gradlew :app:assembleRelease --no-daemon
 
