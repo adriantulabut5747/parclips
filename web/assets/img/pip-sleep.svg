@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" role="img" aria-label="Pip, the parclips mascot">
+<defs>
+<linearGradient id="gsleepb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EE9A78"/><stop offset=".55" stop-color="#D97757"/><stop offset="1" stop-color="#B5532F"/></linearGradient>
+<linearGradient id="gsleepa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EE9A78"/><stop offset="1" stop-color="#B5532F"/></linearGradient>
+<linearGradient id="gsleepc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2927" stop-opacity=".75"/><stop offset=".45" stop-color="#2A2927"/><stop offset="1" stop-color="#2A2927"/></linearGradient>
+<linearGradient id="gsleepp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#EFE9DC"/></linearGradient>
+<radialGradient id="gsleeps" cx=".85" cy=".95" r=".75"><stop offset="0" stop-color="#B5532F" stop-opacity=".85"/><stop offset="1" stop-color="#B5532F" stop-opacity="0"/></radialGradient>
+<radialGradient id="gsleeph" cx=".25" cy=".08" r=".55"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="gsleepk"><rect x="36" y="44" width="128" height="156" rx="34"/></clipPath>
+</defs>
+<ellipse cx="100" cy="218" rx="62" ry="8" fill="#1F1E1D" opacity=".16"/>
+<rect x="68" y="190" width="22" height="26" rx="11" fill="#B5532F"/><rect x="110" y="190" width="22" height="26" rx="11" fill="#B5532F"/>
+<path d="M40 132 q-14 14 -6 30" fill="none" stroke="url(#gsleepa)" stroke-width="16" stroke-linecap="round"/>
+<path d="M160 132 q14 14 6 30" fill="none" stroke="url(#gsleepa)" stroke-width="16" stroke-linecap="round"/>
+<rect x="36" y="44" width="128" height="156" rx="34" fill="url(#gsleepb)"/>
+<rect x="36" y="44" width="128" height="156" rx="34" fill="url(#gsleeps)"/><rect x="36" y="44" width="128" height="156" rx="34" fill="url(#gsleeph)"/>
+<rect x="36.5" y="44.5" width="127" height="155" rx="33.5" fill="none" stroke="#fff" stroke-opacity=".25"/>
+<g transform="rotate(-3 100 128)"><rect x="54" y="72" width="92" height="112" rx="14" fill="#1F1E1D" opacity=".12" transform="translate(3 5)"/><rect x="54" y="72" width="92" height="112" rx="14" fill="url(#gsleepp)"/>
+<rect x="68" y="152" width="40" height="6" rx="3" fill="#E3E0D6"/><rect x="68" y="164" width="60" height="6" rx="3" fill="#E3E0D6"/>
+<ellipse cx="70" cy="128" rx="8" ry="5" fill="#F2A48A" opacity=".55"/><ellipse cx="130" cy="128" rx="8" ry="5" fill="#F2A48A" opacity=".55"/>
+<path d="M73 113 q9 7 18 0 M109 113 q9 7 18 0" fill="none" stroke="#1F1E1D" stroke-width="4" stroke-linecap="round"/><ellipse cx="100" cy="132" rx="5" ry="4" fill="#1F1E1D"/></g>
+<rect x="70" y="30" width="60" height="30" rx="12" fill="url(#gsleepc)"/><rect x="88" y="37" width="24" height="9" rx="4.5" fill="#D97757"/><rect x="74" y="33" width="52" height="5" rx="2.5" fill="#fff" opacity=".22"/>
+<g fill="#1F1E1D" font-family="Unbounded,Arial Black,sans-serif" font-weight="800"><text x="160" y="52" font-size="22">z</text><text x="176" y="34" font-size="16">z</text></g>
+</svg>

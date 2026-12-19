@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Try the keyboard · parclips</title>
+<meta name="description" content="A working copy of the parclips keyboard in your browser. Copy something, open the clipboard, and watch it reach the computer side.">
+<meta name="theme-color" content="#FAF9F5">
+<meta property="og:title" content="Try the parclips keyboard">
+<meta property="og:image" content="assets/img/og.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/try.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="parclips home"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#1F1E1D" stroke-width="2.6" stroke-linecap="round"><path d="M9 16V7.5a3 3 0 0 1 6 0V17a4.5 4.5 0 0 1-9 0V9"/></svg></span>parclips</a>
+    <nav class="links" aria-label="Main">
+      <a href="./#how">How it works</a>
+      <a href="./#features">Features</a>
+      <a href="try.html" aria-current="page">Try it</a>
+      <a href="./#safety">Safety</a>
+      <a href="./#faq">Questions</a>
+    </nav>
+    <a class="btn ink nav-cta" href="./#download">Download</a>
+    <button class="ib menu-b" id="menuB" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu">
+    <a href="./">Home</a>
+    <a href="./#features">Features</a>
+    <a href="./#download">Download</a>
+    <a href="app.html">Open web app</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="stage wrap" aria-labelledby="tryH">
+    <div class="duo">
+      <div class="intro">
+        <p class="eyebrow"><span></span>Runs in your browser</p>
+        <h1 class="h" id="tryH">Try the keyboard</h1>
+        <p class="lede">This is the parclips keyboard, working. Copy something in the chat, open the clipboard above the keys, and sign in to watch your copies reach the computer.</p>
+        <ol class="steps" id="steps">
+          <li data-s="copy"><i>1</i><span>Copy a message</span></li>
+          <li data-s="clip"><i>2</i><span>Open the clipboard</span></li>
+          <li data-s="paste"><i>3</i><span>Paste a clip</span></li>
+          <li data-s="sign"><i>4</i><span>Sign in to sync</span></li>
+        </ol>
+      </div>
+
+      <div class="phone">
+        <div class="screen" id="screen">
+          <div class="sbar" aria-hidden="true"><span>9:41</span><span class="sig"><i></i><i></i><i></i><i></i></span></div>
+          <div class="chat" id="chat" aria-label="Sample chat">
+            <div class="cwho"><span class="cav">M</span><div><b>Mika</b><small>sample chat</small></div></div>
+            <div class="bub"><p>found the place, here's the pin: maps.app.goo.gl/rH8xg2pXv</p><button class="cbtn" data-copy="https://maps.app.goo.gl/rH8xg2pXv">Copy link</button></div>
+            <div class="bub"><p>gate code is 2048, see you at 7!</p><button class="cbtn" data-copy="Gate code 2048, 7 PM">Copy</button></div>
+            <div class="bub sys"><p>Your sign-in code is 482913. Don't share it.</p><button class="cbtn" data-copy="482913" data-private>Copy code</button></div>
+            <div id="sent"></div>
+          </div>
+          <div class="compose">
+            <input class="fld" id="field" placeholder="Message" aria-label="Message" autocomplete="off">
+            <button class="cbtn" id="copyField">Copy</button>
+            <button class="send" id="send" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13m-5-6 6 6-6 6"/></svg></button>
+          </div>
+          <div class="kbd" id="kbd">
+            <div class="kbar">
+              <button class="kb-ib" id="kClip" aria-pressed="false" aria-label="Clipboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9.5 4V3h5v1M9 10h6M9 14h6"/></svg><b class="badge" id="badge" hidden>0</b></button>
+              <span class="hint" id="kHint">parclips</span>
+              <button class="kb-ib" id="kSet" aria-pressed="false" aria-label="Keyboard settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></button>
+            </div>
+            <div class="keys" id="keys"></div>
+            <div class="pan" id="pan" hidden></div>
+          </div>
+          <div class="ptoast" id="ptoast" role="status" aria-live="polite"></div>
+          <div class="sheet" id="sheet" hidden>
+            <div class="in" role="dialog" aria-modal="true" aria-labelledby="sheetH">
+              <img src="assets/img/pip-hold.svg" alt="" width="84" height="84">
+              <h2 class="h" id="sheetH">Sign in to sync</h2>
+              <p>Copies from this keyboard will show up on your computer too. The keyboard keeps working without this.</p>
+              <button class="btn or" id="demoIn">Use the demo account</button>
+              <button class="btn line" id="sheetClose">Not now</button>
+              <p class="tiny">In the real app this is your email code or Google.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="link-line" aria-hidden="true"><span class="fly" id="fly"></span></div>
+
+      <div class="pc">
+        <div class="win">
+          <div class="wbar" aria-hidden="true"><i></i><i></i><i></i><span>parclips web app</span></div>
+          <div class="wbody">
+            <div class="whead"><b class="h">Your clips</b><span class="live" id="wLive" hidden><i></i>Live</span></div>
+            <div id="wList" class="wlist" aria-live="polite"></div>
+          </div>
+        </div>
+        <div class="pc-foot">
+          <button class="btn line sm" id="reset">Start over</button>
+          <a class="btn ink sm" href="app.html">Open the real web app</a>
+        </div>
+      </div>
+    </div>
+    <p class="note">Everything here is a sample. Nothing you type leaves this page.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><p class="tagline">Copy it once.<br>Find it later.</p><a class="btn or" href="./#download">Download for Android</a></div>
+      <div><h2>Product</h2><ul><li><a href="./#how">How it works</a></li><li><a href="./#features">Features</a></li><li><a href="try.html">Try it</a></li></ul></div>
+      <div><h2>Account</h2><ul><li><a href="app.html">Web app</a></li><li><a href="app.html#signin">Sign in</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="./#faq">Questions</a></li><li><a href="./#safety">Safety</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+    </div>
+    <div class="base"><span>© <span id="yr">2026</span> parclips</span><span>Made for Android</span></div>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/try.js"></script>
+</body>
+</html>

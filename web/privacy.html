@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy · parclips</title>
+<meta name="description" content="What parclips keeps, where it goes, and how to delete it.">
+<meta name="theme-color" content="#FAF9F5">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/doc.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="parclips home"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#1F1E1D" stroke-width="2.6" stroke-linecap="round"><path d="M9 16V7.5a3 3 0 0 1 6 0V17a4.5 4.5 0 0 1-9 0V9"/></svg></span>parclips</a>
+    <nav class="links" aria-label="Main">
+      <a href="./#how">How it works</a>
+      <a href="./#features">Features</a>
+      <a href="try.html">Try it</a>
+      <a href="./#safety">Safety</a>
+      <a href="./#faq">Questions</a>
+    </nav>
+    <a class="btn ink nav-cta" href="./#download">Download</a>
+    <button class="ib menu-b" id="menuB" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu">
+    <a href="./">Home</a>
+    <a href="./#features">Features</a>
+    <a href="./#download">Download</a>
+    <a href="app.html">Open web app</a>
+  </nav>
+</header>
+<main id="main" class="doc wrap">
+  <p class="draft">Draft for the owner to review before launch. It describes how this code works today.</p>
+  <h1 class="h">Privacy</h1>
+  <p class="upd">Last updated December 19, 2026</p>
+  <p class="lead">parclips is a keyboard that keeps what you copy. That makes your clips some of the most personal data on your phone, so here is exactly what happens to them.</p>
+
+  <h2>What the keyboard reads</h2>
+  <p>Android only lets the keyboard you're typing with see what you copy. While parclips is your keyboard, it notices each new copy and adds it to the clipboard list on your phone.</p>
+  <ul>
+    <li><b>Private copies are skipped.</b> When an app marks a copy as sensitive, as password managers and many banking apps do, parclips doesn't save it.</li>
+    <li><b>Your typing isn't stored.</b> The keys you press go to the app you're typing in, and parclips keeps no record of them.</li>
+    <li><b>You can turn saving off</b> in the keyboard's settings at any time.</li>
+  </ul>
+
+  <h2>What stays on your phone</h2>
+  <p>Without an account, your clips live only on your phone, in the keyboard's own storage. Uninstalling the app removes them.</p>
+
+  <h2>What goes to your account</h2>
+  <p>If you sign in, each saved clip is sent to your parclips account so the web app can show it. For each clip we store the text you copied, whether it's a link, whether you pinned it, which of your devices it came from, and when.</p>
+  <ul>
+    <li>Your account is your email address, or your Google account if you sign in with Google.</li>
+    <li>The database only returns a clip to the account that owns it. Other people, including other parclips users, can't read your clips.</li>
+    <li>Clips travel over encrypted connections (HTTPS).</li>
+    <li>Copies made while you're offline wait on your phone and are sent when you're back online.</li>
+  </ul>
+
+  <h2>Deleting</h2>
+  <p>Deleting a clip on the web app or the keyboard deletes it from your account and your other devices. The web app's settings let you delete every clip at once or download a copy first. Deleting your account removes all of its clips.</p>
+
+  <h2>Who runs the servers</h2>
+  <p>Accounts and clips are stored with Supabase, a database service. The website is hosted on Vercel. Both act on parclips' behalf and only to run the service.</p>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>No ads, and no selling or sharing of your clips.</li>
+    <li>No reading of your clips by people, except when you ask for help and point us to one.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <p>Contact details go here before launch.</p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><p class="tagline">Copy it once.<br>Find it later.</p><a class="btn or" href="./#download">Download for Android</a></div>
+      <div><h2>Product</h2><ul><li><a href="./#how">How it works</a></li><li><a href="./#features">Features</a></li><li><a href="try.html">Try it</a></li></ul></div>
+      <div><h2>Account</h2><ul><li><a href="app.html">Web app</a></li><li><a href="app.html#signin">Sign in</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="./#faq">Questions</a></li><li><a href="./#safety">Safety</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+    </div>
+    <div class="base"><span>© <span id="yr">2026</span> parclips</span><span>Made for Android</span></div>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
